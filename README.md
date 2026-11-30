@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Ederson
 
-<!--
-**edersonceccato/edersonceccato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Back-End Developer** · Brazil (UTC-3)
 
-Here are some ideas to get you started:
+I build web applications and system integrations with Node.js and SQL databases. Since 2023 I have worked mostly in logistics and transportation, with real-time vehicle tracking, third-party APIs and ERP integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work lives in private repositories.
+
+### Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Back-end | Node.js, TypeScript, JavaScript, REST APIs, Web Services |
+| Databases | SQL Server, MySQL, PostgreSQL |
+| Front-end | React, React Native, HTML5, CSS, Bootstrap |
+| Data | Power BI |
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/ederson-ceccato/)
